@@ -39,3 +39,68 @@ El sistema está organizado por módulos:
 - No escalable horizontalmente
 - Alto acoplamiento
 - Dependencia de una sola base de datos
+
+---
+
+#  Arquitectura Objetivo - Microservicios
+
+El sistema evolucionará hacia una arquitectura distribuida basada en microservicios.
+
+---
+
+##  Servicios definidos
+
+- Auth Service
+- User Service
+- Group Service
+- Messaging Service
+- File Service
+
+---
+
+##  Comunicación
+
+- REST → Cliente
+- gRPC → interna
+- Kafka/RabbitMQ → eventos
+
+---
+
+##  Beneficios
+
+- Escalabilidad
+- Desacoplamiento
+- Tolerancia a fallos
+
+---
+
+# 🔄 Plan de Migración
+
+## 📌 Estrategia
+
+Se adoptará una migración progresiva desde el monolito hacia microservicios.
+
+---
+
+##  Fases
+
+### Fase 1
+- Monolito funcional
+
+### Fase 2
+- Separación lógica de módulos
+
+### Fase 3
+- Extracción de servicios:
+  - auth-service
+  - user-service
+
+### Fase 4
+- Implementación de mensajería y gRPC
+
+---
+
+##  Técnica
+
+- Strangler Pattern
+- Separación por dominios
