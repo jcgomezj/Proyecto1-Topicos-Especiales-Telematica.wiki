@@ -74,9 +74,9 @@ El sistema evolucionará hacia una arquitectura distribuida basada en microservi
 
 ---
 
-# 🔄 Plan de Migración
+#  Plan de Migración
 
-## 📌 Estrategia
+##  Estrategia
 
 Se adoptará una migración progresiva desde el monolito hacia microservicios.
 
