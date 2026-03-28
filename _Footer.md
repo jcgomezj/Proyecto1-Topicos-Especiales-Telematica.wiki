@@ -1,6 +1,6 @@
-# 🧩 Versión Actual - Monolito
+#  Versión Actual - Monolito
 
-## 📌 Descripción
+##  Descripción
 
 Actualmente, el sistema se encuentra implementado como un monolito, en el cual todos los módulos funcionales están integrados en una única aplicación.
 
@@ -12,7 +12,7 @@ Esto incluye:
 
 ---
 
-## 🎯 Objetivo del monolito
+##  Objetivo del monolito
 
 El objetivo de esta fase es:
 
