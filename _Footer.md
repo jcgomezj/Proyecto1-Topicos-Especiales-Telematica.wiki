@@ -108,6 +108,72 @@ Se adoptará una migración progresiva desde el monolito hacia microservicios.
 ## Diagrama C4
 <img width="1434" height="438" alt="image" src="https://github.com/user-attachments/assets/ce3faf52-83b6-4d3f-99bf-bfea2b120645" />
 ---
-## Interfaz de usuario
+#  Interfaz de Usuario
+
+<img width="1600" height="964" alt="image" src="https://github.com/user-attachments/assets/92e0efe0-b4f5-4675-87a6-242db8f5ee15" />
+
+
+##  Descripción General
+
+La interfaz de usuario de GroupsApp permite la interacción en tiempo real entre usuarios dentro de grupos de conversación, siguiendo un modelo similar a aplicaciones modernas de mensajería como Whatsapp.
+
+---
+
+##  Estructura de la Interfaz
+
+La interfaz está compuesta por tres secciones principales:
+
+###  Panel lateral izquierdo (Grupos)
+
+- Lista de grupos disponibles
+- Botón para crear nuevos grupos
+- Selección activa del grupo actual
+
+Esto permite al usuario navegar entre diferentes conversaciones de manera rápida.
+
+---
+
+###  Área central (Chat)
+
+- Visualización de mensajes del grupo seleccionado
+- Diferenciación entre mensajes enviados y recibidos
+- Información del remitente (nombre del usuario)
+- Timestamp de cada mensaje
+- Soporte para contenido multimedia (imágenes)
+
+---
+
+###  Panel inferior (Entrada de mensaje)
+
+- Campo de texto para escribir mensajes
+- Botón de envío
+- Opción de adjuntar archivos
+
+---
+
+###  Panel lateral inferior (Miembros)
+
+- Lista de usuarios conectados
+- Indicador de estado (online/offline)
+
+---
+
+##  Funcionalidades Evidenciadas
+
+A partir de la interfaz se puede evidenciar que el sistema soporta:
+
+- Comunicación en tiempo real
+- Manejo de múltiples usuarios en un grupo
+- Persistencia de mensajes
+- Envío de archivos multimedia
+- Identificación del estado de entrega (doble check)
+
+---
+
+##  Relación con la Arquitectura
+
+Esta interfaz actúa como cliente del sistema, consumiendo los endpoints del backend (monolito) mediante API REST.
+
+En futuras versiones, esta misma interfaz podrá interactuar con múltiples microservicios sin necesidad de cambios significativos, gracias al desacoplamiento del backend.
 
 
