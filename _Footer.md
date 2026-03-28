@@ -108,9 +108,11 @@ Se adoptará una migración progresiva desde el monolito hacia microservicios.
 ## Diagrama C4
 <img width="1434" height="438" alt="image" src="https://github.com/user-attachments/assets/ce3faf52-83b6-4d3f-99bf-bfea2b120645" />
 ---
+
+
 ##  Interfaz de Usuario
 
-<img width="1200" height="964" alt="image" src="https://github.com/user-attachments/assets/92e0efe0-b4f5-4675-87a6-242db8f5ee15" />
+<img width="900" height="900" alt="image" src="https://github.com/user-attachments/assets/92e0efe0-b4f5-4675-87a6-242db8f5ee15" />
 
 
 ##  Descripción General
