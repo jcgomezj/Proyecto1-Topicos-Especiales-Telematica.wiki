@@ -104,3 +104,10 @@ Se adoptará una migración progresiva desde el monolito hacia microservicios.
 
 - Strangler Pattern
 - Separación por dominios
+
+## Diagrama C4
+<img width="1434" height="438" alt="image" src="https://github.com/user-attachments/assets/ce3faf52-83b6-4d3f-99bf-bfea2b120645" />
+---
+## Interfaz de usuario
+
+
